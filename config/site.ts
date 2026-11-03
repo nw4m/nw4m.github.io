@@ -11,10 +11,10 @@ export const profile = {
 
 export const meta = {
   url: "https://nw4m.github.io",
-  title: "Wisky / Dev",
-  description: "I love pancakes",
+  title: "Wisky Dev",
+  description: "Kitty Go",
   thumbnail: "/banner.gif",
-  thumbnailSize: { width: 498, height: 280 },
+  thumbnailSize: { width: 1280, height: 720 },
 } as const;
 
 export const assets = {
