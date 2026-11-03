@@ -87,7 +87,7 @@ export const tools: Card[] = [
   },
   {
     title: "Arch Linux",
-    body: "I use Arch btw. Primary development environment — minimal, fast, and fully customized. Deep familiarity with Linux internals, package management, and system configuration.",
+    body: "I use Arch btw.",
     icon: "arch",
   },
 ];
