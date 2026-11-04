@@ -6,7 +6,7 @@ export const profile = {
   tagline: "DEVELOPER · Software Engineer",
   heading: "Portfolio",
   about:
-    "I'm Wisky, a software engineer who loves turning ideas into working products. I develop Discord bots that help communities run smoothly, and I'm comfortable designing websites that look good and feel easy to use. I enjoy working across both the code and the design side, which helps me build projects that are functional and polished.",
+    "“Hi, I’m Wisky, and I work as a software engineer, a field I truly love. I also work as a Discord bot developer on the side, using languages like JavaScript and Python. Right now, I’m learning Assembly, and I’m trying to learn how to build good web pages. I wouldn’t call myself a professional, but I’d describe myself as intermediate. Oh, and I love Lain.”",
 } as const;
 
 export const meta = {
