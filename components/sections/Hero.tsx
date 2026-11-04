@@ -10,7 +10,6 @@ export function Hero({ className = "" }: { className?: string }) {
             src={assets.avatar}
             alt={profile.name}
             fill
-            priority
             className="object-contain object-bottom drop-shadow-[0_10px_40px_rgba(120,40,180,0.55)]"
           />
         </div>
