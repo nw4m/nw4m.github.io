@@ -6,7 +6,7 @@ export const profile = {
   tagline: "DEVELOPER · Software Engineer",
   heading: "Portfolio",
   about:
-    "I'm Wisky, a developer focused on building Discord bots and backend systems. I work mainly in JavaScript and Python to create feature-rich, scalable bots, and use C++ when performance and low-level control matter. I have a solid understanding of systems development — from designing efficient architectures to handling concurrency and memory. I care about writing clean, maintainable code and building tools that actually solve problems.",
+    "I'm Wisky, a software engineer who loves turning ideas into working products. I develop Discord bots that help communities run smoothly, and I'm comfortable designing websites that look good and feel easy to use. I enjoy working across both the code and the design side, which helps me build projects that are functional and polished.",
 } as const;
 
 export const meta = {
