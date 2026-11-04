@@ -13,7 +13,7 @@ export const meta = {
   url: "https://nw4m.github.io",
   title: "Wisky Dev",
   description: "Kitty Go",
-  thumbnail: "/banner.png",
+  thumbnail: "/banner.gif",
   thumbnailSize: { width: 1280, height: 720 },
 } as const;
 
